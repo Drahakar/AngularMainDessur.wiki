@@ -29,7 +29,7 @@ Welcome to the AngularMainDessur wiki!
 |   +-- dist /* This is where the final version of the app will be produced, we won't use it */
 |   +-- leChatServer /* This will be our file / REST endpoint server, to be used once you do routing */
 |   +-- node_modules
-|   +-- test /* Contains all of our tests for our app
+|   +-- test /* Contains all of our tests for our app */
 ```
 # Exercice0 
 * Show chat messages (`ng-repeat`)
@@ -70,7 +70,7 @@ Welcome to the AngularMainDessur wiki!
  * Create a userService that will get the user from our REST endpoint (`GET /users/infoSlow/:userName`)
     * the userService will also be responsible for getting and saving the profile (`GET/POST /users/profile`)
  * The user information service is quite slow, make sure you have a message that shows that we are actually doing something, until the service sends a response.
- * Write some tests that shows that your service contact the right endpoint (`$httpEndpoint`)
+ * Write some tests that show that your service contacts the right endpoint (`$httpEndpoint`)
  * Make sure you are no longer showing the status once the user service sent a response
 
 ## 1.4 Callback hell
