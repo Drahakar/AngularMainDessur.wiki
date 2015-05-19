@@ -74,7 +74,7 @@ Welcome to the AngularMainDessur wiki!
  * Make sure you are no longer showing the status once the user service sent a response
 
 ## 1.4 Callback hell
- * Lets look at how hellish callback can be :sa: 
+ * Lets look at how hellish callback can be :S
 
 ## 1.5 Promises
  * Lets not write an epic staircase of doom
