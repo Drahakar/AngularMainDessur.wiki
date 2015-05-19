@@ -32,3 +32,23 @@ Welcome to the AngularMainDessur wiki!
 |   +-- test /* Contains all of our tests for our app
 ```
 # Exercice0 
+* Show chat messages (`ng-repeat`)
+   * Show images (`ng-src` and binding)
+   * Show username (binding)
+* filter chat message (`ng-filter`)
+
+## Extra
+* Show even message as blue and odd message as red (`ng-class`)
+
+# Exercice1
+
+## 1.0 It begins
+* Run the server (`cd leChatServer; grunt`)
+* Figure out how it is still working (`ng-controller`, controllers/chat.js)
+* Run the tests (`grunt karma:unit`)
+
+## 1.1 Lets route stuff
+ * Create a default route configuration (`angular.config`, `$routeProvider`)
+ * Create a view file for the chat and add a view to our `index.html` (`ng-view`)
+ * Create a route and a view for the `user.html` and the `profile.html` page
+
