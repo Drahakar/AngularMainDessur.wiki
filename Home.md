@@ -66,8 +66,25 @@ Welcome to the AngularMainDessur wiki!
 
 ## 1.3 $http
  * Reset your server :) (It will be less confusing this way)
- * Create a chatService that will get the message from our REST endpoint (`GET /chat`).
+ * Create a chatService that will get and sendthe message from our REST endpoint (`GET/POST /chat`, `$http`).
  * Create a userService that will get the user from our REST endpoint (`GET /users/infoSlow/:userName`)
     * the userService will also be responsible for getting and saving the profile (`GET/POST /users/profile`)
- * Write some tests that shows that your service contact the right endpoint
+ * The user information service is quite slow, make sure you have a message that shows that we are actually doing something, until the service sends a response.
+ * Write some tests that shows that your service contact the right endpoint (`$httpEndpoint`)
+ * Make sure you are no longer showing the status once the user service sent a response
+
+## 1.4 Callback hell
+ * Lets look at how hellish callback can be :sa: 
+
+## 1.5 Promises
+ * Lets not write an epic staircase of doom
+ * The current user service is super slow and costs alot, let's try our other service that is super cheap but unfortunately less reliable.
+    * Get users information from `GET /users/infoFast/:userName` instead of the slow one
+    * The fast one fails alot :(, make sure to use the slowone if the fast one fails.
+ * Once you send a chat message, you should automaticaly get new messages (promise chaining)
+ * Don't forget to write tests!
+
+## 1.6 Gravy
+ * Let go your imagination and improve your chat as you want!
+
 
