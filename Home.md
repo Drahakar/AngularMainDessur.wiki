@@ -4,7 +4,7 @@ Welcome to the AngularMainDessur wiki!
 1. `npm install`
 1. `bower install`
 1. `grunt`
-1. (if applicable) `leChatServer/grunt`
+1. (if applicable) `cd leChatServer; npm install; grunt`
 1. (if applicable) `grunt karma:unit`
 
 # Project Structure
