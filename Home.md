@@ -1,5 +1,12 @@
 Welcome to the AngularMainDessur wiki!
 
+#Initial Setup
+1. `npm install`
+1. `bower install`
+1. `grunt`
+1. (if applicable) `leChatServer/grunt`
+1. (if applicable) `grunt karma:unit`
+
 # Project Structure
 ```
 .
