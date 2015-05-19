@@ -1,6 +1,7 @@
 Welcome to the AngularMainDessur wiki!
 
 # Project Structure
+```
 .
 +-- Exercice0 /* This is where you start your journey */
 +-- Exercice1 /* This is where you will do most of your work */
@@ -13,5 +14,5 @@ Welcome to the AngularMainDessur wiki!
 |   +-- leChatServer /* This will be our file / REST endpoint server, to be used once you do routing */
 |   +-- node_modules
 |   +-- test /* Contains all of our tests for our app
-
+```
 # Exercice0 
