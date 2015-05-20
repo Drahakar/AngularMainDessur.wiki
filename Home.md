@@ -1,7 +1,10 @@
 Welcome to the AngularMainDessur wiki!
 
 #Initial Setup
+1. Install nodejs
 1. `npm install`
+1. `npm install -g bower`
+1. `npm install -g grunt-cli`
 1. `bower install`
 1. `grunt`
 1. (if applicable) `cd leChatServer; npm install; grunt`
